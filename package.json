@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "clean-css": "^5.3.3",
-    "confetti": "^4.2.1",
+    "confetti": "^4.3.0",
     "eleventy-plugin-purgecss": "^0.7.0",
     "html-minifier": "^5.5.2",
     "terser": "^5.51.2"
