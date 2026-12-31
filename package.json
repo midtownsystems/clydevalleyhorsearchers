@@ -18,7 +18,7 @@
     "clean-css": "^5.3.3",
     "confetti": "^5.0.0",
     "eleventy-plugin-purgecss": "^0.7.0",
-    "html-minifier": "^5.6.1",
+    "html-minifier": "^5.6.4",
     "terser": "^5.51.2"
   },
   "repository": {
